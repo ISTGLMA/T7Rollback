@@ -2,7 +2,7 @@
 
 **T7Rollback** is a simple and clean tool designed to roll back **Call of Duty: Black Ops III** to the version before the February 19, 2026 update. This is especially useful for players who rely on mods like T7Patch or T7x that were broken by the recent game update. The goal is to provide a straightforward, safe, and hassle-free way to restore an older version without manually messing with SteamCMD or game files.
 
-<img width="975" height="430" alt="{DC8E300D-F1BB-4841-A290-4DF0F9A44BFA}" src="https://github.com/user-attachments/assets/870d1c08-0668-464a-b78a-8b96f78dbb63" />
+<img width="979" height="512" alt="image" src="https://github.com/user-attachments/assets/d1f2a667-f0cb-424e-a4ab-4f21b7fd8c6d" />
 
 
 ---
@@ -26,7 +26,7 @@
    - SteamCMD will handle login, depot download, and file replacement.  
 4. Wait for the tool to finish. Once done, you’ll see `All done! :)`.  
 
-> Note: You must log into SteamCMD using your Steam credentials. You will not be able to play online unless using T7Patch or T7x.  
+> Note: You must log into SteamCMD using your Steam credentials.
 
 ---
 
