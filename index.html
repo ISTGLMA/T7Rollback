@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>T7Rollback | Black Ops III Rollback</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500&family=Roboto&display=swap" rel="stylesheet">
+<style>
+    * { margin:0; padding:0; box-sizing:border-box; transition: all 0.15s ease; }
+    body {
+        font-family: 'Roboto', sans-serif;
+        background:#0b0b0b;
+        color:#eee;
+        line-height:1.6;
+    }
+    body:hover {
+        background:#0c0c0c;
+    }
+    header {
+        background:#0b0b0b;
+        padding:5rem 1rem 3rem;
+        text-align:center;
+        border-bottom:3px solid #d32f2f;
+    }
+    header h1 {
+        font-family:'Orbitron', sans-serif;
+        color:#d32f2f;
+        font-size:3rem;
+        letter-spacing:2px;
+        margin-bottom:1rem;
+    }
+    header p {
+        color:#bbb;
+        font-size:1.2rem;
+    }
+    main {
+        max-width:900px;
+        margin:3rem auto;
+        padding:0 1rem;
+    }
+    section { margin-bottom:3rem; }
+    .download-section {
+        text-align:center;
+        margin:3rem 0;
+    }
+    .download-btn {
+        display:inline-block;
+        background:#d32f2f;
+        color:#fff;
+        font-weight:bold;
+        padding:1rem 2rem;
+        font-size:1.2rem;
+        text-decoration:none;
+        border-radius:4px;
+        transition:0.3s ease;
+    }
+    .download-btn:hover {
+        background:#b71c1c;
+        transform:scale(1.05);
+    }
+    h2 {
+        color:#d32f2f;
+        font-family:'Orbitron', sans-serif;
+        font-size:2rem;
+        margin-bottom:1rem;
+    }
+    ol, ul { margin-left:2rem; margin-bottom:2rem; }
+    li { margin-bottom:0.7rem; }
+    code {
+        background:#222;
+        color:#f5f5f5;
+        padding:0.2rem 0.5rem;
+        border-radius:3px;
+        font-family:monospace;
+    }
+    .note {
+        background:#1c1c1c;
+        border-left:4px solid #d32f2f;
+        padding:1rem;
+        margin-top:1rem;
+        border-radius:3px;
+        font-size:0.95rem;
+    }
+    footer {
+        text-align:center;
+        padding:2rem 1rem;
+        color:#888;
+        font-size:0.9rem;
+        border-top:1px solid #222;
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>T7Rollback</h1>
+    <p>Revert Black Ops III to the version before the 19 February 2026 update</p>
+</header>
+
+<main>
+    <section class="download-section">
+        <a class="download-btn" href='https://github.com/ISTGLMA/T7Rollback/releases/latest/download/T7Rollback.exe' target="_blank">
+            Download Latest Version
+        </a>
+    </section>
+
+    <section>
+        <h2>About</h2>
+        <p>
+            T7Rollback automatically restores Black Ops III to the version prior to the 19 February 2026 patch, making mods like T7Patch, T7x, and Workshop mods compatible again. The process is safe, fast, and includes automatic file verification.
+        </p>
+    </section>
+
+    <section>
+        <h2>Manual Rollback</h2>
+        <p>If you prefer to rollback manually, follow these steps:</p>
+        <ol>
+            <li>Open Steam's console: <code>steam://open/console</code></li>
+            <li>Enter: <code>download_depot 311210 311211 9084453472036406216</code></li>
+            <li>Locate the depot in your Steam installation library, e.g.: <code>C:\Program Files (x86)\Steam\steamapps\content\app_311210\depot_311211</code></li>
+            <li>Copy <code>BlackOps3.exe</code> and <code>installscript_311210.vdf</code> to your Black Ops III folder</li>
+            <li>Overwrite the files in: <code>C:\Program Files (x86)\Steam\steamapps\common\Call of Duty Black Ops III</code></li>
+        </ol>
+        <div class="note">Ensure Steam and Black Ops III are closed before proceeding.</div>
+    </section>
+</main>
+
+<footer>
+    &copy; 2026 ISTGLMA | <a href="https://github.com/ISTGLMA/T7Rollback" style="color:#d32f2f;">GitHub Repository</a>
+</footer>
+
+</body>
+</html>
